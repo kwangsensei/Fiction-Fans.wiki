@@ -3,7 +3,7 @@
 ## 1. Illustration for fiction
 
 As a writer, I would like to add some illustrations for my fiction. 
-So that can help readers visualize the fiction and to make sure readers understand the fiction I’m trying to convey.
+So that can help readers visualize the fiction and to make sure readers understand the fiction I am trying to tell.
 
 Acceptance Criteria:
 * Given that I write a fiction, When I want to add an illustration for cover, Then I can add a fiction’s cover.
