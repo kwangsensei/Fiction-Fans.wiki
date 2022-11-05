@@ -12,3 +12,4 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 1. Web application can be open.
 2. The fiction was shown in correct format.
 
+## Retrospective
