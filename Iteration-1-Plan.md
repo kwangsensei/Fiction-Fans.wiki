@@ -13,3 +13,5 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 2. The fiction was shown in correct format.
 
 ## Retrospective
+# Work well
+# Problem and method to solve.
