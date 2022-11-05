@@ -15,5 +15,5 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 ## Retrospective
 * Work well
 ***
-*Problem and method to solve.
+* Problem and method to solve.
 *** 
