@@ -1,5 +1,5 @@
 ## Goal of iteration 1
-A web application can show fiction on web page in the same format as writer saw when edit in web editor.
+A web application can show fiction's story on web page in the same format as writer saw when edit in web editor.
 
 ## Task
 All tasks should be recorded on Project Board for [Iteration 1](https://github.com/users/KwangSensei/projects/4/views/2)
@@ -10,7 +10,7 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 
 ## Milestones
 1. Web application can be open.
-2. The fiction was shown in correct format.
+2. The fiction's story was shown in writer wrote format.
 
 ## Retrospective
 * Work well
