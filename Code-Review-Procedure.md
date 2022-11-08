@@ -15,8 +15,8 @@
 1. Recheck code by reviewing step again.
 1. redo again until no issue are added.
 
-### Code Review Checklist
-# format and comment
+# Code Review Checklist
+### format and comment
 Compare code with beta branch and review what different in feature branch.
 * Are comment for class and methods write in correct format?
 * Are comment for class and methods write clear and understandable?
