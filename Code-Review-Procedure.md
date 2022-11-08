@@ -1,13 +1,13 @@
-### Before review
+# Before review
 1. Check .py file with pep8 and fix it.
 1. Create unittest for feature that want to add and test it.
 1. Check doc string in each class and method if some don't have, add it!
 1. After push and update feature branch, use pull request and wait for other to review it.
 1. Create checklist for reviewing.
-### Reviewing
+# Reviewing
 1. Every members reviewing code with checklist
 1. Every members comment on pull request and create issue for feature branch.
-### Rework
+# Rework
 1. Everybody discuss about issue that created and find possible solution together.
 1. if the author think some issue shouldn't be fixed explain the reason to other members.
    * If all members agree with reason close that issue.
@@ -22,14 +22,14 @@ Compare code with beta branch and review what different in feature branch.
 * Are comment for class and methods write clear and understandable?
 * Are class and methods name writer clear and understandable?
 * Are variable name clear and understandable?
-# Refactor
+### Refactor
 Compare code with beta branch and review what different in feature branch.
 * No duplication with long statement logic.
 * the Method doing one work.
 * No lazy class.
 * No unnecessary if, else statement.
 * No unnecessary method(Method that only use one time.).
-# runserver command
+### runserver command
 > Use python manage.py runserver then test this checklist?
 * Do added feature display style and fonts correct on web browser?
 * Do url mapping work correctly?
