@@ -1,5 +1,5 @@
 ### Before review
-1. Check .py file with pep8 and fix it to have atlest 8 score.
+1. Check .py file with pep8 and fix it.
 1. Create unittest for feature that want to add and test it.
 1. Check doc string in each class and method if some don't have, add it!
 1. After push and update feature branch, use pull request and wait for other to review it.
@@ -16,8 +16,22 @@
 1. redo again until no issue are added.
 
 ### Code Review Checklist
-Compare code with beta branch and review what different in feature branch.
 # format and comment
-   * Are variable name clear and understandable?
-   * 
-  
+Compare code with beta branch and review what different in feature branch.
+* Are comment for class and methods write in correct format?
+* Are comment for class and methods write clear and understandable?
+* Are class and methods name writer clear and understandable?
+* Are variable name clear and understandable?
+# Refactor
+Compare code with beta branch and review what different in feature branch.
+* No duplication with long statement logic.
+* the Method doing one work.
+* No lazy class.
+* No unnecessary if, else statement.
+* No unnecessary method(Method that only use one time.).
+# runserver command
+> Use python manage.py runserver then test this checklist?
+* Do added feature display style and fonts correct on web browser?
+* Do url mapping work correctly?
+* Do button and hyperlink in web page work correctly?
+* Do web page match expectation in term of style and look. 
