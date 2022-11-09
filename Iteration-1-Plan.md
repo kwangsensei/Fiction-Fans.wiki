@@ -18,5 +18,5 @@ All tasks should be recorded on Project Board for [Iteration 1](https://github.c
 * Problem and method to solve.
    * Team members work in same content and conflict with each other.
       * Fix by before someone start to work on something he/she should add it to task board and assign him/herself in.
-* Team members don't agree with each other in which coding style to use. E.g. in view some want to write in method but some want to write in generic class.
-   * Still can't find agreement with each other.(Not solved yet)
+   * Team members don't agree with each other in which coding style to use. E.g. in view some want to write in method but some want to write in generic class.
+      * Still can't find agreement with each other.(Not solved yet)
