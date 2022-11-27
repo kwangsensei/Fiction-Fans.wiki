@@ -5,10 +5,6 @@ A web application can show fiction's story on web page in the same format as wri
 # Task
 
 All tasks is recorded on Project Board for [Iteration 1](https://github.com/users/KwangSensei/projects/4/views/2)
-1. Create story.html template to show a fiction text and picture
-2. Create class FictionTitle and FictionChapter in models.
-3. Create class FictionView and ChapterView in views.
-4. Create url.py and URL paths for views.
 
 # Milestones
 
