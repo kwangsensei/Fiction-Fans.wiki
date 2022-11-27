@@ -4,17 +4,18 @@ Web application have first version of homepage and some necessary features for r
 
 # Task
 
-All tasks is recorded on Project Board for [Iteration 2](https://github.com/users/KwangSensei/projects/4/views/3)
+All tasks are recorded on Project Board for [Iteration 2](https://github.com/users/KwangSensei/projects/4/views/3)
 
-# Milestones
+# Acceptance Criteria
 
-1. Web application can be open.
-2. The fiction's story was shown in format that same as writer wrote.
+1. Users can create, edit and delete fictions and chapters.
+2. Users can insert images in chapter content.
 
 # Retrospective
 
 ## What went right
-   * None.
+* We successfully implement create, edit and delete features.
+* All URLs is mapping successfully.
+* We all have agreed to use generic class views.
 ## What went wrong
-   * Team members work in same content and conflict with each other. So, before someone start to work on something they should add it to task board and assign themselves in.
-   * Team members don't agree with each other in which coding style to use. E.g. in view some want to write in method, but some want to write in generic class. We still can't find agreement with each other.
+* We cannot load `CSS` files to use style on `HTML` templates. So, we have to add style on each template.
