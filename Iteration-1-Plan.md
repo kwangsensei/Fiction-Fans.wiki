@@ -16,6 +16,7 @@ All tasks is recorded on Project Board for [Iteration 1](https://github.com/user
 ## What went right
 
 * None.
+
 ## What went wrong
 
 * Team members work in same content and conflict with each other. So, before someone start to work on something they should add it to task board and assign themselves in.
