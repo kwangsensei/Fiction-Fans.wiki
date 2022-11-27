@@ -4,8 +4,7 @@ Web application have first version of homepage and some necessary features for r
 
 # Task
 
-All tasks is recorded on Project Board for [Iteration 2]
-(https://github.com/users/KwangSensei/projects/4/views/3)
+All tasks is recorded on Project Board for [Iteration 2](https://github.com/users/KwangSensei/projects/4/views/3)
 
 # Milestones
 
