@@ -6,7 +6,7 @@ Project documentations for the **Fiction Fans** web application project.
 * [[Requirements]]
 * [[User Stories]]
 * [[Development Plan]]
-* [[Code Review Procedure]]
+* [[Code Review ]]
 
 ## Iteration Plan
 
