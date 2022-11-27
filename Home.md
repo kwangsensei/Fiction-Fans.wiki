@@ -2,9 +2,9 @@
 
 Project documentations for the **Fiction Fans** web application project.
 
-* [[Vision Statement]]
-* [[Requirements]]
 * [[User Stories]]
+* [[Requirements]]
+* [[Vision Statement]]
 * [[Development Plan]]
 * [[Code Review]]
 
