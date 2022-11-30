@@ -25,3 +25,4 @@ All tasks are recorded on Project Board for [Iteration 4](https://github.com/use
 
 * We have to cut off some features that we mention in project proposal. So, our application will not have some mentioned features.
 * We have chosen the bad choice for deploy our application on host server by **Azure** web app service. So, we have encounter so many bugs during improve our templates.
+* Comment text area is not a flex type. So, text area will go beyond some borders.
