@@ -8,23 +8,20 @@ All tasks are recorded on Project Board for [Iteration 4](https://github.com/use
 
 # Acceptance Criteria
 
-1. Users register their username and password, then be able to use them for login to website.
-2. Users able to **edit** or **delete** only their own created fiction. Other users cannot **edit** or **delete** other user's fiction.
-3. Display all submitted fictions of the user in user profile page.
-4. Web application display friendly looking, and user can easily find the links on the website.
-5. User must login before comment, redirect to login page if not logged in.
+1. Users can login with **Google Account**. Display first name of logged in **Google Account** on website.
+2. User travel website without login is read-only mode. They cannot access create, edit, delete, rate and comment features.
+3. User can only edit/delete the fiction they submitted.
 
 # Retrospective
 
 ## What went right
 
-* Successfully updated and improved templated to be friendly looking and clean.
-* Successfully query all summited fictions to display on user profile page.
-* All URLs mapping and redirect page successfully.
-* Users can comment on chapter page. All comments display on comment history.
-* We can now load static files.
+* We can successfully fix some bugs that we have encountered.
+* We can successfully implement the OAuth feature.
+* Our website templates are constantly updated. Now they are more friendly-looking than before.
+* After change the host server, we have more great time with deployment our web application.
 
 ## What went wrong
 
-* Users still edit or delete on every fiction, even they are not submitted by that user.
-* Insert image feature is not working because conflict on media URLs.
+* We have to cut off some features that we mention in project proposal. So, our application will not have some mentioned features.
+* We have chosen the bad choice for deploy our application on host server by **Azure** web app service. So, we have encounter so many bugs during improve our templates.
