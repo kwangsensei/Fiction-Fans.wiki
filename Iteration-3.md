@@ -8,14 +8,23 @@ All tasks are recorded on Project Board for [Iteration 3](https://github.com/use
 
 # Acceptance Criteria
 
-1. Users can register their username and password, then be able to use them for login to website.
-2. Users can be **edit** or **delete** only their own created fiction. Other users cannot **edit** or **delete** other user's fiction.
+1. Users register their username and password, then be able to use them for login to website.
+2. Users able to **edit** or **delete** only their own created fiction. Other users cannot **edit** or **delete** other user's fiction.
+3. Display all submitted fictions of the user in user profile page.
+4. Web application display friendly looking, and user can easily find the links on the website.
+5. User must login before comment, redirect to login page if not logged in.
 
 # Retrospective
 
 ## What went right
-* We successfully implement create, edit and delete features.
-* All URLs is mapping successfully.
-* We all have agreed to use generic class views.
+
+* Successfully updated and improved templated to be friendly looking and clean.
+* Successfully query all summited fictions to display on user profile page.
+* All URLs mapping and redirect page successfully.
+* Users can comment on chapter page. All comments display on comment history.
+* We can now load static files.
+
 ## What went wrong
-* We cannot load `CSS` files from *Static* to use style on `HTML` templates. So, we have to add style on each template.
+
+* Users still edit or delete on every fiction, even they are not submitted by that user.
+* Insert image feature is not working because conflict on media URLs.
