@@ -18,4 +18,4 @@ All tasks are recorded on Project Board for [Iteration 2](https://github.com/use
 * All URLs is mapping successfully.
 * We all have agreed to use generic class views.
 ## What went wrong
-* We cannot load `CSS` files to use style on `HTML` templates. So, we have to add style on each template.
+* We cannot load `CSS` files from *Static* to use style on `HTML` templates. So, we have to add style on each template.
