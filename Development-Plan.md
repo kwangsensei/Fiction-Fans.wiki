@@ -52,7 +52,6 @@ The application will be implemented in 4 iterations. Each iteration has a durati
 - `GitHub` Wiki for project documents.
 - `GitHub` Project for backlog, tasks, and work management.
 - `Visual Studio Code` (Eclipse) for coding.
-- Add your own technology & tools. You should update this during the project if you add/change your tools.
 
 # Open Issues
 
