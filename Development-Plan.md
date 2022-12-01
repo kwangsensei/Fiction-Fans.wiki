@@ -1,4 +1,4 @@
-The application will be implemented in 4 iterations. Each iteration has a duration of 1 week.
+The application will be implemented in 4 iterations. Each iteration has a duration of 1-2-week.
 
 # Timeline
 
