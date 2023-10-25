@@ -1,4 +1,4 @@
-# User stories
+# User Stories
 
 ## 1. Illustration for fiction
 
